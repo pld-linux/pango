@@ -42,12 +42,12 @@ BuildRequires:	xorg-lib-libX11-devel
 BuildRequires:	xorg-lib-libXft-devel >= 2.1.0
 BuildRequires:	xorg-lib-libXrender-devel
 BuildRequires:	xz
-Requires:	cairo >= 1.18.0
-Requires:	fontconfig-libs >= 1:2.15.0
-Requires:	freetype >= 2.1.7
-Requires:	fribidi >= 1.0.6
-Requires:	glib2 >= 1:2.82
-Requires:	harfbuzz >= 8.4.0
+Requires:	cairo%{?_isa} >= 1.18.0
+Requires:	fontconfig-libs%{?_isa} >= 1:2.15.0
+Requires:	freetype%{?_isa} >= 2.1.7
+Requires:	fribidi%{?_isa} >= 1.0.6
+Requires:	glib2%{?_isa} >= 1:2.82
+Requires:	harfbuzz%{?_isa} >= 8.4.0
 Obsoletes:	libpango24 < 1
 Obsoletes:	pango-modules < 1:1.38.0-1
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
@@ -66,7 +66,7 @@ internacionalizado.
 Summary:	Pango tools
 Summary(pl.UTF-8):	Narzędzia pango
 Group:		X11/Applications
-Requires:	%{name} = %{epoch}:%{version}-%{release}
+Requires:	%{name}%{?_isa} = %{epoch}:%{version}-%{release}
 # "gm convert" optionally used in pango-view
 Suggests:	GraphicsMagick
 Obsoletes:	pango-view < 1:1.42.2
@@ -85,16 +85,16 @@ Narzędzia pango:
 Summary:	Header files for Pango libraries
 Summary(pl.UTF-8):	Pliki nagłówkowe bibliotek Pango
 Group:		X11/Development/Libraries
-Requires:	%{name} = %{epoch}:%{version}-%{release}
-Requires:	cairo-devel >= 1.18.0
-Requires:	fontconfig-devel >= 1:2.15.0
-Requires:	freetype-devel >= 2.1.7
-Requires:	fribidi-devel >= 1.0.6
-Requires:	glib2-devel >= 1:2.82
-Requires:	harfbuzz-devel >= 8.4.0
-%{?with_libthai:Requires:	libthai-devel >= 0.1.9}
-Requires:	xorg-lib-libX11-devel
-Requires:	xorg-lib-libXft-devel >= 2.1.0
+Requires:	%{name}%{?_isa} = %{epoch}:%{version}-%{release}
+Requires:	cairo-devel%{?_isa} >= 1.18.0
+Requires:	fontconfig-devel%{?_isa} >= 1:2.15.0
+Requires:	freetype-devel%{?_isa} >= 2.1.7
+Requires:	fribidi-devel%{?_isa} >= 1.0.6
+Requires:	glib2-devel%{?_isa} >= 1:2.82
+Requires:	harfbuzz-devel%{?_isa} >= 8.4.0
+%{?with_libthai:Requires:	libthai-devel%{?_isa} >= 0.1.9}
+Requires:	xorg-lib-libX11-devel%{?_isa}
+Requires:	xorg-lib-libXft-devel%{?_isa} >= 2.1.0
 Obsoletes:	libpango24-devel < 1
 
 %description devel
@@ -107,7 +107,7 @@ Pliki nagłówkowe bibliotek Pango.
 Summary:	Static pango libraries
 Summary(pl.UTF-8):	Biblioteki statyczne pango
 Group:		X11/Development/Libraries
-Requires:	%{name}-devel = %{epoch}:%{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{epoch}:%{version}-%{release}
 
 %description static
 Static pango libraries.
