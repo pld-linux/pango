@@ -9,19 +9,19 @@ Summary:	System for layout and rendering of internationalized text
 Summary(pl.UTF-8):	System renderowania międzynarodowego tekstu
 Summary(pt_BR.UTF-8):	Sistema para layout e renderização de texto internacionalizado
 Name:		pango
-Version:	1.56.4
+Version:	1.58.0
 Release:	1
 Epoch:		1
 License:	LGPL v2+
 Group:		X11/Libraries
-Source0:	https://download.gnome.org/sources/pango/1.56/%{name}-%{version}.tar.xz
-# Source0-md5:	3db267bc07bfd96615c652e9187b85b5
+Source0:	https://download.gnome.org/sources/pango/1.58/%{name}-%{version}.tar.xz
+# Source0-md5:	077834dd91c98fe4638deb99515c20d2
 URL:		https://gnome.pages.gitlab.gnome.org/pango/Pango/
 # cairo-ft cairo-pdf cairo-png cairo-ps cairo-xlib
 BuildRequires:	cairo-devel >= 1.18.0
 BuildRequires:	cairo-gobject-devel >= 1.18.0
 %{?with_apidocs:BuildRequires:	docutils >= 0.13.1}
-BuildRequires:	fontconfig-devel >= 1:2.15.0
+BuildRequires:	fontconfig-devel >= 1:2.17.0
 BuildRequires:	freetype-devel >= 2.1.7
 BuildRequires:	fribidi-devel >= 1.0.6
 %{?with_apidocs:BuildRequires:	gi-docgen >= 2021.1}
@@ -43,7 +43,7 @@ BuildRequires:	xorg-lib-libXft-devel >= 2.1.0
 BuildRequires:	xorg-lib-libXrender-devel
 BuildRequires:	xz
 Requires:	cairo%{?_isa} >= 1.18.0
-Requires:	fontconfig-libs%{?_isa} >= 1:2.15.0
+Requires:	fontconfig-libs%{?_isa} >= 1:2.17.0
 Requires:	freetype%{?_isa} >= 2.1.7
 Requires:	fribidi%{?_isa} >= 1.0.6
 Requires:	glib2%{?_isa} >= 1:2.82
@@ -87,7 +87,7 @@ Summary(pl.UTF-8):	Pliki nagłówkowe bibliotek Pango
 Group:		X11/Development/Libraries
 Requires:	%{name}%{?_isa} = %{epoch}:%{version}-%{release}
 Requires:	cairo-devel%{?_isa} >= 1.18.0
-Requires:	fontconfig-devel%{?_isa} >= 1:2.15.0
+Requires:	fontconfig-devel%{?_isa} >= 1:2.17.0
 Requires:	freetype-devel%{?_isa} >= 2.1.7
 Requires:	fribidi-devel%{?_isa} >= 1.0.6
 Requires:	glib2-devel%{?_isa} >= 1:2.82
